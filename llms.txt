@@ -1,7 +1,7 @@
 # DateKnight
 
 DateKnight: Couple Card Games is a couples card game for date night.
-Website: https://dateknight-lyart.vercel.app/
+Website: https://dateknight-app.vercel.app/
 
 ## Facts
 - Audience: couples first, with double date and friends decks.
@@ -13,6 +13,6 @@ Website: https://dateknight-lyart.vercel.app/
 - Email promise: no spam or marketing ever, only early release updates.
 
 ## Pages
-- Home: https://dateknight-lyart.vercel.app/
-- Privacy: https://dateknight-lyart.vercel.app/privacy.html
-- Terms: https://dateknight-lyart.vercel.app/terms.html
+- Home: https://dateknight-app.vercel.app/
+- Privacy: https://dateknight-app.vercel.app/privacy.html
+- Terms: https://dateknight-app.vercel.app/terms.html
