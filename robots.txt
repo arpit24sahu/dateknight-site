@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dateknight.vercel.app/sitemap.xml

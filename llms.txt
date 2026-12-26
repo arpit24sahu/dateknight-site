@@ -1,0 +1,18 @@
+# DateKnight
+
+DateKnight: Couple Card Games is a couples card game for date night.
+Website: https://dateknight.vercel.app/
+
+## Facts
+- Audience: couples first, with double date and friends decks.
+- Play style: pass one phone, draw a card, read aloud, answer together, skip any card.
+- Decks: First Blush, After Dinner, Deep Talk, Spiced Up, Long Distance, Double Date.
+- Tone: sweet, deep and tastefully spiced up.
+- Pricing promise: first full deck free, lifetime premium unlock, no weekly subscription trap.
+- Early access: email signup gives premium features free for early members.
+- Email promise: no spam or marketing ever, only early release updates.
+
+## Pages
+- Home: https://dateknight.vercel.app/
+- Privacy: https://dateknight.vercel.app/privacy.html
+- Terms: https://dateknight.vercel.app/terms.html

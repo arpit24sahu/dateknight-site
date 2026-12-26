@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DateKnight: Couple Card Games for Date Night</title>
+<meta name="description" content="DateKnight is a couples card game for sweet, deep and spiced up date night questions. Pass one phone, draw a card, answer together and feel closer.">
+<link rel="canonical" href="https://dateknight.vercel.app/">
+<meta property="og:title" content="DateKnight: Couple Card Games">
+<meta property="og:description" content="Sweet, deep and spiced up cards for couples. Draw a card. Answer honestly. Fall a little more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dateknight.vercel.app/">
+<meta property="og:image" content="https://dateknight.vercel.app/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DateKnight: Couple Card Games">
+<meta name="twitter:description" content="Cards for couples who want more than small talk.">
+<meta name="twitter:image" content="https://dateknight.vercel.app/assets/og.svg">
+<meta name="theme-color" content="#12040b">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DateKnight: Couple Card Games","applicationCategory":"EntertainmentApplication","operatingSystem":"Android, iOS","url":"https://dateknight.vercel.app/","description":"A couples card game with sweet, deep and spiced up date night questions.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"First deck free with lifetime unlock option"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do couples play DateKnight?","acceptedAnswer":{"@type":"Answer","text":"Choose a deck, draw a card, read it aloud, take turns answering and swipe for the next card."}},{"@type":"Question","name":"Is DateKnight a subscription?","acceptedAnswer":{"@type":"Answer","text":"No weekly subscription. Start with a free deck and unlock premium decks with a lifetime option."}},{"@type":"Question","name":"Can DateKnight be spiced up?","acceptedAnswer":{"@type":"Answer","text":"Yes. Couples can choose sweet, deep or spiced up decks and skip any card."}}]}
+</script>
+</head>
+<body>
+<header class="nav">
+<a class="brand" href="./"><span class="mark">♞</span> DateKnight</a>
+<nav><a href="#decks">Decks</a><a href="#play">Play</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<button class="btn small" data-open-signup>Get the app</button>
+</header>
+<main>
+<section class="hero">
+<div class="glow"></div>
+<p class="eyebrow">Cards for couples</p>
+<h1>Put the phones down.<br><span>Pick a card up.</span></h1>
+<p class="lead">Sweet questions, deep talks and a little spice for date night. One phone, two hearts, zero small talk.</p>
+<div class="store-row">
+<button class="store" data-open-signup aria-label="Get it on Google Play"><small>GET IT ON</small><strong>Google Play</strong></button>
+<button class="store" data-open-signup aria-label="Download on the App Store"><small>Download on the</small><strong>App Store</strong></button>
+</div>
+<p class="micro">Early access members get premium features free.</p>
+<div class="phone" aria-label="DateKnight sample card preview">
+<div class="phone-top"><span>DateKnight</span><span>♥</span></div>
+<p class="deck-label">After Dinner</p>
+<h2 id="heroCard">What is one small thing I do that makes you feel chosen?</h2>
+<button class="btn" id="drawHero">Draw another card</button>
+<div class="chips"><span>Sweet</span><span>Deep</span><span>Spiced</span></div>
+</div>
+</section>
+
+<section id="decks" class="section">
+<p class="eyebrow">Choose your mood</p>
+<h2>Decks for every kind of night</h2>
+<div class="grid">
+<article><span>🌸</span><h3>First Blush</h3><p>Soft questions for new couples, first dates and butterflies.</p></article>
+<article><span>💗</span><h3>After Dinner</h3><p>Warm prompts for slow evenings, long drives and cozy corners.</p></article>
+<article><span>🌙</span><h3>Deep Talk</h3><p>Honest questions about love, trust, dreams and growing together.</p></article>
+<article><span>🔥</span><h3>Spiced Up</h3><p>Playful heat for couples who want the night to linger.</p></article>
+<article><span>💌</span><h3>Long Distance</h3><p>Questions that make miles feel smaller and calls feel closer.</p></article>
+<article><span>🥂</span><h3>Double Date</h3><p>Light cards for couples, friends and laughter around the table.</p></article>
+</div>
+</section>
+
+<section id="play" class="section split">
+<div>
+<p class="eyebrow">How it works</p>
+<h2>Draw. Answer. Melt a little.</h2>
+<ol class="steps">
+<li><strong>Pick a deck</strong><span>Choose sweet, deep or spiced.</span></li>
+<li><strong>Read aloud</strong><span>Pass one phone between you.</span></li>
+<li><strong>Answer honestly</strong><span>Skip any card, anytime.</span></li>
+<li><strong>Save favourites</strong><span>Keep the answers you never want to forget.</span></li>
+</ol>
+</div>
+<div class="sample">
+<p class="deck-label" id="sampleDeck">Deep Talk</p>
+<h3 id="sampleCard">When did you first feel safe being fully yourself with me?</h3>
+<div class="sample-actions">
+<button class="btn ghost" id="skipCard">Skip</button>
+<button class="btn" id="nextCard">Next card</button>
+</div>
+</div>
+</section>
+
+<section class="section promise">
+<h2>No weekly subscription trap.</h2>
+<p>Your first full deck is free. Premium decks unlock with one honest lifetime option. No surprise weekly bill for asking your partner a question.</p>
+</section>
+
+<section id="pricing" class="section">
+<p class="eyebrow">Honest pricing</p>
+<h2>Free to fall for. Lifetime to keep.</h2>
+<div class="pricing">
+<article><h3>Free Deck</h3><p class="price">$0</p><p>Start tonight with a full couples deck.</p><button class="btn ghost" data-open-signup>Start free</button></article>
+<article class="featured"><p class="badge">Early access gift</p><h3>Lifetime Premium</h3><p class="price">Free for early members</p><p>All decks, favourites, spiced up cards and future date night packs.</p><button class="btn" data-open-signup>Claim premium free</button></article>
+</div>
+</section>
+
+<section id="faq" class="section faq">
+<p class="eyebrow">Questions</p>
+<h2>Before your next date night</h2>
+<details><summary>How do couples play DateKnight?</summary><p>Choose a deck, draw a card, read it aloud, take turns answering and swipe for the next card.</p></details>
+<details><summary>Is DateKnight only for couples?</summary><p>Couples come first. Double date and friends decks are there when the table gets bigger.</p></details>
+<details><summary>Can it be spiced up?</summary><p>Yes, tastefully. Choose the spiced deck when you want playful heat, and skip anything that does not fit your mood.</p></details>
+<details><summary>Is there a weekly subscription?</summary><p>No. DateKnight is built around a free first deck and a lifetime unlock.</p></details>
+<details><summary>What happens when I join early access?</summary><p>You leave your email, get premium features free as an early member, and receive only early release updates. No spam or marketing ever. We promise.</p></details>
+</section>
+
+<section class="cta">
+<h2>Your next date night deserves better questions.</h2>
+<div class="store-row center">
+<button class="store" data-open-signup><small>GET IT ON</small><strong>Google Play</strong></button>
+<button class="store" data-open-signup><small>Download on the</small><strong>App Store</strong></button>
+</div>
+</section>
+</main>
+<footer>
+<span>♞ DateKnight</span>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<span>Made for couples, with love.</span>
+</footer>
+
+<div class="modal" id="signupModal" hidden role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+<div class="modal-card">
+<button class="close" id="closeModal" aria-label="Close">×</button>
+<p class="eyebrow">Early access</p>
+<h2 id="signupTitle">Get premium features free</h2>
+<p>Sign up for early access and we will send your invite. Email only.</p>
+<form id="signupForm">
+<label for="email">Email address</label>
+<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn wide" type="submit">Join early access</button>
+</form>
+<p class="micro">No spam or marketing ever. We promise. Only updates related to early release.</p>
+<p class="status" id="formStatus" role="status"></p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
